@@ -34,7 +34,7 @@ Total: **143** lines of code across **6** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,368 · **Forks**: 301 · **Open issues**: 2,038 · **Contributors**: 13
+- **Stars**: 3,369 · **Forks**: 301 · **Open issues**: 2,038 · **Contributors**: 13
 
 ## Totals (cumulative)
 
@@ -73,4 +73,4 @@ Install metadata for antigravity-cli lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T13:09:29Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T13:13:42Z._
