@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 95026676,
       "digest": "sha256:e12d1b26e0da0010b0fe1a83f5934e3a335be287cd909128f81d91ecb0473400",
-      "download_count": 813,
+      "download_count": 822,
       "created_at": "2026-12-01T07:58:35Z",
       "updated_at": "2026-12-01T07:58:42Z",
       "browser_download_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.21/agy_cli_linux_arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 104333765,
       "digest": "sha256:45c992ac7a08475fe895a4fc7cbb865f62d8454027f2f5174a5902c4621b426b",
-      "download_count": 6596,
+      "download_count": 6766,
       "created_at": "2026-12-01T07:58:35Z",
       "updated_at": "2026-12-01T07:58:42Z",
       "browser_download_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.21/agy_cli_linux_x64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 86567445,
       "digest": "sha256:e16448a245531879074e2959eb03b181defa25f5b8e70dfb5b2d7a0e9fac1342",
-      "download_count": 3275,
+      "download_count": 3312,
       "created_at": "2026-12-01T07:58:42Z",
       "updated_at": "2026-12-01T07:58:46Z",
       "browser_download_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.21/agy_cli_mac_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 92204054,
       "digest": "sha256:ca6cfe6b56f4a151da33772b29df55b17c634df5a417463f78aaac9c29bf2be1",
-      "download_count": 237,
+      "download_count": 241,
       "created_at": "2026-12-01T07:58:35Z",
       "updated_at": "2026-12-01T07:58:41Z",
       "browser_download_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.21/agy_cli_mac_x64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 86433029,
       "digest": "sha256:02623086aac6cfd77df9e8e1570ce703cc55508e3210b2111a415c1bb22bb3a0",
-      "download_count": 4139,
+      "download_count": 4236,
       "created_at": "2026-12-01T07:58:42Z",
       "updated_at": "2026-12-01T07:58:46Z",
       "browser_download_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.21/agy_cli_windows_x64.zip"

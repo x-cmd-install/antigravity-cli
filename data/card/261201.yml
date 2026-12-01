@@ -7,7 +7,7 @@ about:
   latestVersion: "1.5.21"
   latestRelease: "1.5.21"
   latestPrerelease: ""
-  collectedAt: 2026-12-01T13:09:06Z
+  collectedAt: 2026-12-01T13:13:16Z
 timeline:
   created: 2026-05-13
   lastCommit: 2026-12-01
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-12-01
   lastPrerelease: 
 popularity:
-  star: 3368
+  star: 3369
   watcher: 31
   fork: 301
   release: 102
@@ -80,7 +80,7 @@ total:
   commit: 121
 ---
 path: /home/runner/.x-repo/github.com/google-antigravity/antigravity-cli
-collectedAt: 2026-12-01T13:09:08Z
+collectedAt: 2026-12-01T13:13:19Z
 loc:
   Sh:
     code: 143
