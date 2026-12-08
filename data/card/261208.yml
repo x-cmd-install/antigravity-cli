@@ -1,0 +1,102 @@
+about:
+  description: "Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal."
+  license: NOASSERTION
+  homepage: https://antigravity.google/product/antigravity-cli/
+  head: 2e17111
+  archived: false
+  latestVersion: "1.5.26"
+  latestRelease: "1.5.26"
+  latestPrerelease: ""
+  collectedAt: 2026-12-08T13:25:32Z
+timeline:
+  created: 2026-05-13
+  lastCommit: 2026-12-08
+  lastVersion: 2026-12-08
+  lastRelease: 2026-12-08
+  lastPrerelease: 
+popularity:
+  star: 3560
+  watcher: 31
+  fork: 311
+  release: 107
+  contributor: 14
+  pullRequest: 62
+  issue: 2310
+recent:
+  last30d:
+    since: 2026-11-08
+    release: 23
+    mergedPR: 0
+    openPR: 7
+    closedIssue: 63
+    openIssue: 830
+    commit: 22
+  last60d:
+    since: 2026-10-09
+    release: 44
+    mergedPR: 0
+    openPR: 13
+    closedIssue: 102
+    openIssue: 1067
+    commit: 47
+  last90d:
+    since: 2026-09-09
+    release: 66
+    mergedPR: 0
+    openPR: 16
+    closedIssue: 161
+    openIssue: 1209
+    commit: 67
+  last180d:
+    since: 2026-06-11
+    release: 100
+    mergedPR: 10
+    openPR: 24
+    closedIssue: 451
+    openIssue: 1507
+    commit: 111
+  last360d:
+    since: 2025-12-13
+    release: 100
+    mergedPR: 12
+    openPR: 27
+    closedIssue: 666
+    openIssue: 1644
+    commit: 123
+  last720d:
+    since: 2024-12-18
+    release: 100
+    mergedPR: 12
+    openPR: 27
+    closedIssue: 666
+    openIssue: 1644
+    commit: 128
+total:
+  release: 107
+  mergedPR: 12
+  openPR: 27
+  closedIssue: 666
+  openIssue: 1644
+  commit: 128
+---
+path: /home/runner/.x-repo/github.com/google-antigravity/antigravity-cli
+collectedAt: 2026-12-08T13:25:33Z
+loc:
+  Sh:
+    code: 143
+    comments: 26
+    blanks: 23
+    files: 2
+  Markdown:
+    code: 0
+    comments: 1589
+    blanks: 270
+    files: 4
+total:
+  code: 146
+  comments: 1615
+  blanks: 293
+  files: 6
+---
+
+---
