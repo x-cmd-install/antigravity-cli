@@ -2,85 +2,85 @@ about:
   description: "Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal."
   license: NOASSERTION
   homepage: https://antigravity.google/product/antigravity-cli/
-  head: 2e17111
+  head: d1e3e30
   archived: false
-  latestVersion: "1.5.26"
-  latestRelease: "1.5.26"
+  latestVersion: "1.5.27"
+  latestRelease: "1.5.27"
   latestPrerelease: ""
-  collectedAt: 2026-12-08T13:25:32Z
+  collectedAt: 2026-12-09T12:31:07Z
 timeline:
   created: 2026-05-13
-  lastCommit: 2026-12-08
-  lastVersion: 2026-12-08
-  lastRelease: 2026-12-08
+  lastCommit: 2026-12-09
+  lastVersion: 2026-12-09
+  lastRelease: 2026-12-09
   lastPrerelease: 
 popularity:
-  star: 3560
-  watcher: 31
-  fork: 311
-  release: 107
+  star: 3586
+  watcher: 32
+  fork: 312
+  release: 108
   contributor: 14
   pullRequest: 62
-  issue: 2310
+  issue: 2349
 recent:
   last30d:
-    since: 2026-11-08
-    release: 23
+    since: 2026-11-09
+    release: 24
     mergedPR: 0
     openPR: 7
-    closedIssue: 63
-    openIssue: 830
-    commit: 22
+    closedIssue: 62
+    openIssue: 860
+    commit: 23
   last60d:
-    since: 2026-10-09
-    release: 44
+    since: 2026-10-10
+    release: 45
     mergedPR: 0
-    openPR: 13
-    closedIssue: 102
-    openIssue: 1067
-    commit: 47
+    openPR: 12
+    closedIssue: 104
+    openIssue: 1102
+    commit: 48
   last90d:
-    since: 2026-09-09
+    since: 2026-09-10
     release: 66
     mergedPR: 0
-    openPR: 16
+    openPR: 15
     closedIssue: 161
-    openIssue: 1209
-    commit: 67
+    openIssue: 1242
+    commit: 68
   last180d:
-    since: 2026-06-11
+    since: 2026-06-12
     release: 100
     mergedPR: 10
     openPR: 24
-    closedIssue: 451
-    openIssue: 1507
-    commit: 111
+    closedIssue: 445
+    openIssue: 1542
+    commit: 112
   last360d:
-    since: 2025-12-13
+    since: 2025-12-14
     release: 100
     mergedPR: 12
     openPR: 27
-    closedIssue: 666
-    openIssue: 1644
-    commit: 123
+    closedIssue: 668
+    openIssue: 1681
+    commit: 124
   last720d:
-    since: 2024-12-18
+    since: 2024-12-19
     release: 100
     mergedPR: 12
     openPR: 27
-    closedIssue: 666
-    openIssue: 1644
-    commit: 128
+    closedIssue: 668
+    openIssue: 1681
+    commit: 129
 total:
-  release: 107
+  release: 108
   mergedPR: 12
   openPR: 27
-  closedIssue: 666
-  openIssue: 1644
-  commit: 128
+  closedIssue: 668
+  openIssue: 1681
+  commit: 129
 ---
 path: /home/runner/.x-repo/github.com/google-antigravity/antigravity-cli
-collectedAt: 2026-12-08T13:25:33Z
+collectedAt: 2026-12-09T12:31:09Z
 loc:
   Sh:
     code: 143
@@ -89,15 +89,15 @@ loc:
     files: 2
   Markdown:
     code: 0
-    comments: 1589
-    blanks: 270
+    comments: 1626
+    blanks: 272
     files: 4
 total:
   code: 146
-  comments: 1615
-  blanks: 293
+  comments: 1652
+  blanks: 295
   files: 6
 ---
 
 ---
-{"id":473212258,"author":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOScoSV84cNKVi","tag_name":"1.5.26","target_commitish":"main","name":"1.5.26","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-08T03:52:46Z","updated_at":"2026-12-08T03:52:51Z","published_at":"2026-12-08T03:52:44Z","assets":[{"id":848622347,"node_id":"RA_kwDOScoSV84ylPML","name":"agy_cli_linux_arm64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":99744999,"digest":"sha256:75ce6c8443e8041a165dd69df590178463ed04c459d435a03f8b638e1a8561e6","download_count":1000,"created_at":"2026-12-08T03:52:31Z","updated_at":"2026-12-08T03:52:39Z"},{"id":848622331,"node_id":"RA_kwDOScoSV84ylPL7","name":"agy_cli_linux_arm64_musl.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":94902779,"digest":"sha256:1b8338643aed0d5934cf5dafa431dde86840a7d69bcb8eba61482de05693734c","download_count":38,"created_at":"2026-12-08T03:52:31Z","updated_at":"2026-12-08T03:52:38Z"},{"id":848622336,"node_id":"RA_kwDOScoSV84ylPMA","name":"agy_cli_linux_x64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":109211890,"digest":"sha256:d89c1b6bdb55695f108265deb7c524cf1a2d93a3d325d23376b0c53c385f90b0","download_count":7798,"created_at":"2026-12-08T03:52:31Z","updated_at":"2026-12-08T03:52:38Z"},{"id":848622337,"node_id":"RA_kwDOScoSV84ylPMB","name":"agy_cli_linux_x64_musl.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":101155925,"digest":"sha256:a7bf7a613921d3b1b02618f161c2ee577fb450c4af52d35f4fc9048bbcc9b1c8","download_count":61,"created_at":"2026-12-08T03:52:31Z","updated_at":"2026-12-08T03:52:39Z"},{"id":848622684,"node_id":"RA_kwDOScoSV84ylPRc","name":"agy_cli_mac_arm64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":90876686,"digest":"sha256:20149228cba6b4a08fd78251c64ab60db17265495a2fb3d03d1596bc29ac5ab5","download_count":4531,"created_at":"2026-12-08T03:52:38Z","updated_at":"2026-12-08T03:52:43Z"},{"id":848622334,"node_id":"RA_kwDOScoSV84ylPL-","name":"agy_cli_mac_x64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":97021450,"digest":"sha256:c2477381a984705059c66f60e5b89699a2519633242053d4e8f7431add9280c2","download_count":330,"created_at":"2026-12-08T03:52:31Z","updated_at":"2026-12-08T03:52:38Z"},{"id":848622726,"node_id":"RA_kwDOScoSV84ylPSG","name":"agy_cli_windows_arm64.zip","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":84511034,"digest":"sha256:004de1da197c23c653b0d414c7a3c3520179b48c80c0db8c881da33b4b954d31","download_count":12,"created_at":"2026-12-08T03:52:39Z","updated_at":"2026-12-08T03:52:43Z"},{"id":848622708,"node_id":"RA_kwDOScoSV84ylPR0","name":"agy_cli_windows_x64.zip","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":91190654,"digest":"sha256:2459e2976aed4ff61de5289c00ee39f49fbc78c313c1e90a8d82a512dbf385e8","download_count":6096,"created_at":"2026-12-08T03:52:39Z","updated_at":"2026-12-08T03:52:43Z"}],"body":"- Added HTTP MCP server support (`mcpCapabilities.http`) in `agy acp`'s default single-process mode (previously available only with `--process-per-session`), isolating same-named servers with different URLs or headers per session and keeping explicit `Authorization` headers separate from the shared OAuth token store.\n- Added the `/credentials` (alias `/creds`) slash command and in-chat credential prompt rendering for `--remote-agent` sessions, letting you list, add, rotate (`r`), and delete (`d`) cloud credentials through a masked interactive panel (or `/credentials list` and `/credentials delete <id>`) without saving secrets to prompt history or transcripts.\n- Added remote conversation search in `/resume` and `@conversation:` completions during `--remote-agent` sessions, automatically reconnected remote conversation summary streams after disconnects, and warmed up the remote environment when switching to an existing conversation in `/resume` so the first prompt runs without waiting.\n- Added a read-only `conversation_id` property on `agent()` handles in `run_workflow` Python scripts so concurrent workflows can map finished (or post-creation failed) child agents directly to their child conversation IDs.\n- Changed client-configured MCP servers in `agy acp` to load tools lazily through `call_mcp_tool` by default instead of loading every tool schema eagerly into the prompt; previously, attaching large MCP servers could exceed the customization token budget and drop tools across the session. Editors that need eager schemas can opt in via `_meta.antigravity.eagerMcpServers`, `_meta.antigravity.forceAllToolsEager`, or per-tool `_meta[\"antigravity/alwaysLoad\"]`.\n- Changed `Permission Preset` on the `Remote Agent` tab of `/config` in `--remote-agent` sessions to consolidate options down to `proceed-in-sandbox` and `always-proceed (turbo)`, retiring the separate `request review` preset.\n- Improved file-target summaries in medium-verbosity step rollups to include enough parent directory segments (such as `api/index.ts` and `web/index.ts`) to distinguish files that share the same basename across different directories.\n- Improved the machine switcher and instances list in the Remote Control browser view by listing online machines ahead of offline ones sorted by most recent activity and showing the top 3 by default (always keeping the active machine visible) with a `\"Show all (N)\"` / `\"Show less\"` toggle.\n- Fixed `/plugin` in `--remote-agent` sessions being hidden when no local marketplace was configured and routing subcommands to local disk; `/plugin` now routes `list` and `disconnect` through remote APIs, refuses local-disk subcommands, lists keyless and configured credential-backed plugins under `Installed` with an inline masked configuration form, and shows sync-latency guidance during browser OAuth sign-in.\n- Fixed `agy acp` persisting client-provided MCP server environment variables, HTTP headers, and tokens into saved conversations and forks, and prevented client MCP server names from colliding with or hiding `mcp_config.json` or plugin servers while preserving enterprise MCP allowlist matching on renamed servers.\n- Fixed `agy acp`'s JSON-RPC reader dropping a final newline-delimited message without a trailing newline at EOF and rejecting case-varied `Content-Length` headers.\n- Fixed long-running model generations stalling and entering retry loops behind 6-minute corporate proxies by restoring the default model stream idle timeout from 10 minutes to 5 minutes.\n- Fixed a running `agy remote-control` daemon staying detached until restart after you signed back in from another CLI session while the daemon was signed out; it now detects the new credentials, validates them, and reconnects the Remote Control tunnel automatically.\n- Fixed failed writes to conversation transcript logs (`transcript.jsonl` and `transcript_full.jsonl`) on a full disk leaving truncated JSON fragments that fused with the next write and corrupted transcript search and `/fork` pruning; failed appends now roll back cleanly and pre-existing partial tails heal automatically.\n- Fixed the cursor jumping to the wrong line after accepting an `@`-mention completion inside a wrapped multiline prompt.\n- Fixed ANSI line wrapping splitting OSC 8 terminal hyperlink URLs across lines and counting hidden URL characters as visible width, which broke clickable links and wrapped lines prematurely.\n- Fixed plain-text path tokens (such as `go/foo`) in agent responses being turned into broken clickable terminal hyperlinks.\n- Fixed viewing an artifact with 11 or more diagrams or math blocks in `/artifact` replacing later blocks with an earlier block's content.\n- Fixed `/plugin` autocomplete ghost text corrupting multi-byte UTF-8 characters in plugin names by slicing on rune boundaries instead of byte offsets.\n- Fixed `/codesearch` result snippets truncating multi-byte UTF-8 characters mid-rune and misaligning match highlights when a match exceeds the snippet width.\n- Fixed signing out with `/logout` leaving the previous organization account's admin permission and feature overrides active in the CLI until restart.\n- Fixed delayed tool-approval and agent question prompt responses applying to a different conversation after switching conversations or accounts, cleared stale logged-out state on re-login, and isolated deferred command outputs per conversation.\n","reactions":{"total_count":5,"+1":5,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0}}
+{"id":474497332,"author":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOScoSV84cSEE0","tag_name":"1.5.27","target_commitish":"main","name":"1.5.27","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-09T00:07:20Z","updated_at":"2026-12-09T00:07:26Z","published_at":"2026-12-09T00:07:18Z","assets":[{"id":852896996,"node_id":"RA_kwDOScoSV84y1izk","name":"agy_cli_linux_arm64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":100618040,"digest":"sha256:bd48b7c4d813475221540ed0dc6e1b7bdc5403f7a7542dab0a7f420bd44ae54d","download_count":1314,"created_at":"2026-12-09T00:07:04Z","updated_at":"2026-12-09T00:07:12Z"},{"id":852896999,"node_id":"RA_kwDOScoSV84y1izn","name":"agy_cli_linux_arm64_musl.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":95745698,"digest":"sha256:3d052fca62420adaac5cea8f5b4d35da59bde49f3ce8d34fbcdf1e36142ac228","download_count":26,"created_at":"2026-12-09T00:07:04Z","updated_at":"2026-12-09T00:07:11Z"},{"id":852896997,"node_id":"RA_kwDOScoSV84y1izl","name":"agy_cli_linux_x64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":110165050,"digest":"sha256:7265b9b1ce68fce4e5b29e12bcfbb2c67a04c675d5b1f7698ed6d693e93422d2","download_count":8783,"created_at":"2026-12-09T00:07:04Z","updated_at":"2026-12-09T00:07:13Z"},{"id":852896993,"node_id":"RA_kwDOScoSV84y1izh","name":"agy_cli_linux_x64_musl.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":102083326,"digest":"sha256:890651ab60335f7d828bb3a3ae8252458feff47001ab89a2d0acb8f3afedd01d","download_count":48,"created_at":"2026-12-09T00:07:04Z","updated_at":"2026-12-09T00:07:11Z"},{"id":852897295,"node_id":"RA_kwDOScoSV84y1i4P","name":"agy_cli_mac_arm64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":91720790,"digest":"sha256:911dbc2c047cda9bf7fd70e383fe4d6f6ca57d051d17104a1b357ed70ba4ac18","download_count":5031,"created_at":"2026-12-09T00:07:12Z","updated_at":"2026-12-09T00:07:16Z"},{"id":852897005,"node_id":"RA_kwDOScoSV84y1izt","name":"agy_cli_mac_x64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":97968290,"digest":"sha256:b6f9534b1cf31b9c9bb9c342c6171fecbf319c789ef21ae8518325cfaf29e3f9","download_count":380,"created_at":"2026-12-09T00:07:05Z","updated_at":"2026-12-09T00:07:12Z"},{"id":852897318,"node_id":"RA_kwDOScoSV84y1i4m","name":"agy_cli_windows_arm64.zip","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":85356361,"digest":"sha256:f7c190db4b2438b4e30c24f9aa09354d3fbece5a3c8dc6079e9b32670656a2ef","download_count":23,"created_at":"2026-12-09T00:07:12Z","updated_at":"2026-12-09T00:07:16Z"},{"id":852897311,"node_id":"RA_kwDOScoSV84y1i4f","name":"agy_cli_windows_x64.zip","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":92133197,"digest":"sha256:594a332fc9cc3925c0f4ef2fde72e1a2f7503522cf79ae0afc135273353f2bd4","download_count":7313,"created_at":"2026-12-09T00:07:12Z","updated_at":"2026-12-09T00:07:17Z"}],"body":"- Added multimodal audio, video, and PDF prompt support in `agy acp`, advertising `promptCapabilities.audio` in `initialize`, accepting inline `audio` content blocks and embedded `audio/*`, `video/*`, and `application/pdf` resources in `session/prompt`, and rejecting malformed or oversized media up front with JSON-RPC `-32602`.\n- Improved `/plugin` open, search, and scroll responsiveness by reusing the cached marketplace catalog within its TTL, showing locally installed plugins immediately before marketplace fetches finish, scanning installed plugins in parallel, and caching `Discover` search results.\n- Improved conversation switching responsiveness in `/resume` (for both local and `--remote-agent` sessions) by loading conversation details once per switch instead of repeating the lookup multiple times.\n- Improved scrolling and cursor responsiveness in `/diff` on large diffs and files with inline comments by caching line layout offsets instead of re-measuring and re-rendering every line on each keypress.\n- Improved opening the Diff tab for heavily rewritten or reformatted files in the Remote Control browser view by filtering one-sided lines before computing the diff.\n- Improved responsiveness and memory use in the Remote Control browser view by capping multi-megabyte inline tool outputs at 64 KiB for display while keeping persisted conversation history and full terminal output intact.\n- Improved local security by preventing shell commands and plugin sidecars from invoking account sign-in, plan or project selection, and user-data deletion actions on the CLI's local server.\n- Fixed `/theme` omitting the `adaptive` color scheme from its picker, tab completion, and `/theme adaptive` command, which previously left `adaptive` unhighlighted when active and overwrote it with `terminal` on `Enter`.\n- Fixed `/plugin` jumping and re-centering the list scroll position on keypresses.\n- Fixed CLI startup overwriting `~/.gemini/config/projects/default-cli-project.json` and dropping saved workspace folders and permission grants whenever the cached `default_project_id.txt` file was missing or cleared.\n- Fixed long conversations (over 64 steps) becoming permanently stuck with `tool call id ... not found in map` errors and failing `/compact` after reloading an evicted step whose type changed.\n- Fixed `PreToolUse` hooks in `hooks.json` returning `ask`, `force_ask`, `deny_unless_prior_grant`, or `deny` being silently allowed on tools without static permission resources; those calls now prompt for a one-time approval in interactive sessions and are denied in headless (`-p`) or autonomous runs.\n- Fixed non-scope HTTP 403 and permission-denied responses being misclassified as missing OAuth scopes and prompting you to `/logout` and `/login`, and stopped queued prompts or mid-turn messages from retrying non-transient permission-denied send failures indefinitely.\n- Fixed concurrent updates to file-backed OAuth credential storage (used when the OS keyring is unavailable, over SSH, or in background `agy remote-control` daemons) racing or writing non-atomically, which could leave a 0-byte token file and sign you out, and added transient file-lock retries on Windows.\n- Fixed cached feature and model flags carrying over across sign-out or account switches when a refresh failed, and fixed active Remote Control connections staying open after switching to a Business or Enterprise plan or when an administrator disables Remote Control.\n- Fixed non-ADC Gemini Enterprise CLI sessions omitting the `X-Goog-User-Project` billing header on enterprise requests, and fixed switching enterprise licenses, Google Cloud projects, or Personal and Business plans leaving cached remote routing state pointed at the previous account or tenant.\n- Fixed enterprise browser-access policies (`browser_enabled: false` in Gemini Enterprise admin controls and `browserControls.browserEnabled: false` in managed `admin_settings.json`) failing to disable `/browser` and browser-agent feature flags consistently across sessions and Remote Control.\n- Fixed Windows two-slash `file://C:/...` drive URIs being misinterpreted as network UNC paths (`\\\\C:\\...`), which caused command execution to fail with `\"no such directory\"`, and fixed project imports and URI migrations generating malformed Windows drive URIs.\n- Fixed shell commands failing before spawning a shell when `$HOME` is out of disk space or quota (blocking cleanup commands such as `rm` or `df`), and stopped rewriting an unchanged `agentapi` helper on every command.\n- Fixed background task, subagent, and scheduled timer notifications being silently dropped when disk space or quota is exhausted by buffering undelivered messages in memory and writing read-state files atomically.\n- Fixed voice dictation (`/voice` and `/record`) stalling for 5 to 22 seconds at startup or hanging on cancel on networks that drop or time out DNS `TXT` queries by disabling unused gRPC service-config DNS lookups.\n- Fixed `/swarm` workers inheriting `<subagents>` prompt instructions despite not having subagent tools, which could cause workers to attempt unavailable subagent calls.\n- Fixed `/swarm` workers missing older unread `@mention` messages when paging or reading the latest board posts by holding the read cursor before any skipped unread mention.\n- Fixed custom Markdown agent files misreading `#` comments or headings inside fenced or indented code blocks as top-level section dividers.\n- Fixed `/hooks` silently ignoring disk write failures while keeping unsaved edits active in memory; failed saves now report an error in the status bar, roll back the failed file's in-memory state, and serialize concurrent edits and reloads.\n- Fixed `/context` wrapping token counts to huge values when reported system-prompt sub-category estimates exceeded the parent total or when a token count was negative.\n- Fixed `/tasks` showing an empty list, losing selection, or placing the cursor on a section header when background tasks finish while scrolled down, and fixed bottom entries being clipped when multiple task sections are displayed.\n- Fixed `/diff` dropping removed lines that start with `--` (such as SQL comments or CLI flags) and splitting files mid-hunk into bogus entries when added lines start with `++`.\n- Fixed low-verbosity tool-group headers double-counting or skipping step tokens whenever a non-step item (such as slash-command output or an alert) preceded the group, and guarded conversation rendering against out-of-bounds crashes on stale indices.\n- Fixed inline file-edit diffs containing tabs, CJK characters, or multi-codepoint emoji overflowing the terminal width, and fixed multiline step truncation and non-ASCII tool names corrupting multi-byte UTF-8 characters mid-rune.\n- Fixed syntax-highlighted Markdown code blocks with Windows CRLF (`\\r\\n`) line endings misaligning wrapped lines, dropping characters, or splitting multi-byte UTF-8 characters across lines.\n- Fixed closing the subagent detail view with `Esc`, stopping the subagent, or switching directly to another panel leaking the background subagent event stream for the rest of the session.\n- Fixed potential crashes in `/usage` and `agy usage` when a quota bucket has no reset timestamp or no account client is configured, and fixed concurrency races in `/btw` side-question timeouts and concurrent conversation starts or `/fork` operations.\n- Fixed a data race during live response streaming where concurrent conversation rendering could read mutated pending-step slices and retain truncated step objects in memory.\n- Fixed streaming RPC error trailers being treated as successful completions and dropping structured error details (such as quota exhaustion metadata) in the Remote Control browser view.\n- Fixed failed plugin account disconnects silently closing the plugin detail page and fixed MCP authentication error banners staying hidden on the default Overview tab in the Remote Control browser view.\n","reactions":{"total_count":2,"+1":2,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0}}
