@@ -35,22 +35,22 @@ Total: **143** lines of code across **6** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 3,664 · **Forks**: 316 · **Open issues**: 2,444 · **Contributors**: 14
+- **Stars**: 3,676 · **Forks**: 317 · **Open issues**: 2,465 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 111 · **Merged PRs**: 12 · **Open PRs**: 28 · **Closed issues**: 679 · **Open issues**: 1765 · **Commits**: 132
+- **Releases**: 111 · **Merged PRs**: 12 · **Open PRs**: 28 · **Closed issues**: 680 · **Open issues**: 1785 · **Commits**: 132
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 24 | 0 | 3 | 63 | 915 | 26 |
-| last60d | 2026-10-13 | 47 | 0 | 12 | 108 | 1159 | 51 |
-| 90d | 2026-09-13 | 66 | 0 | 16 | 167 | 1310 | 71 |
-| last180d | 2026-06-15 | 100 | 10 | 25 | 441 | 1616 | 115 |
-| 360d | 2025-12-17 | 100 | 12 | 28 | 679 | 1765 | 127 |
-| last720d | 2024-12-22 | 100 | 12 | 28 | 679 | 1765 | 132 |
+| 30d | 2026-11-13 | 23 | 0 | 3 | 62 | 918 | 19 |
+| last60d | 2026-10-14 | 46 | 0 | 11 | 104 | 1167 | 45 |
+| 90d | 2026-09-14 | 66 | 0 | 16 | 165 | 1324 | 66 |
+| last180d | 2026-06-16 | 100 | 10 | 25 | 439 | 1636 | 113 |
+| 360d | 2025-12-18 | 100 | 12 | 28 | 680 | 1785 | 127 |
+| last720d | 2024-12-23 | 100 | 12 | 28 | 680 | 1785 | 132 |
 
 ## Release assets
 
@@ -74,4 +74,4 @@ Install metadata for antigravity-cli lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T16:44:38Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T14:49:29Z._
