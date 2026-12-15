@@ -19,7 +19,7 @@ x install antigravity-cli
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
 | Sh | 143 | 26 | 23 | 2 |
-| Markdown | 0 | 1,745 | 278 | 4 |
+| Markdown | 0 | 1,783 | 280 | 4 |
 
 ## 源代码
 
@@ -29,41 +29,41 @@ x install antigravity-cli
 
 ## 发布
 
-- **最新版本**: `1.5.30` (2026-12-12)
-- **最近提交**: 2026-12-12
+- **最新版本**: `1.5.31` (2026-12-15)
+- **最近提交**: 2026-12-15
 - **Release 含资产**: 8 个
 
 ## 流行度
 
-- **Star**: 3,709 · **Fork**: 319 · **开放 issue**: 2,497 · **贡献者**: 14
+- **Star**: 3,733 · **Fork**: 319 · **开放 issue**: 2,524 · **贡献者**: 14
 
 ## 累计统计
 
-- **发布数**: 111 · **已合并 PR**: 12 · **开放 PR**: 29 · **已关闭 issue**: 683 · **开放 issue**: 1814 · **提交数**: 132
+- **发布数**: 112 · **已合并 PR**: 12 · **开放 PR**: 29 · **已关闭 issue**: 686 · **开放 issue**: 1838 · **提交数**: 133
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 22 | 0 | 4 | 62 | 938 | 19 |
-| last60d | 2026-10-15 | 45 | 0 | 12 | 106 | 1187 | 45 |
-| 90d | 2026-09-15 | 66 | 0 | 17 | 164 | 1349 | 66 |
-| last180d | 2026-06-17 | 100 | 10 | 26 | 434 | 1660 | 113 |
-| 360d | 2025-12-19 | 100 | 12 | 29 | 683 | 1814 | 127 |
-| last720d | 2024-12-24 | 100 | 12 | 29 | 683 | 1814 | 132 |
+| 30d | 2026-11-15 | 22 | 0 | 4 | 62 | 951 | 20 |
+| last60d | 2026-10-16 | 45 | 0 | 12 | 107 | 1204 | 46 |
+| 90d | 2026-09-16 | 66 | 0 | 17 | 167 | 1367 | 67 |
+| last180d | 2026-06-18 | 100 | 10 | 26 | 431 | 1678 | 114 |
+| 360d | 2025-12-20 | 100 | 12 | 29 | 686 | 1838 | 128 |
+| last720d | 2024-12-25 | 100 | 12 | 29 | 686 | 1838 | 133 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [agy_cli_linux_arm64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.30/agy_cli_linux_arm64.tar.gz) | 105.7 MiB | `native/linux/arm64` |
-| [agy_cli_linux_arm64_musl.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.30/agy_cli_linux_arm64_musl.tar.gz) | 101.0 MiB | `native/linux/arm64/musl` |
-| [agy_cli_linux_x64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.30/agy_cli_linux_x64.tar.gz) | 115.6 MiB | `native/unknown` |
-| [agy_cli_linux_x64_musl.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.30/agy_cli_linux_x64_musl.tar.gz) | 108.0 MiB | `native/unknown` |
-| [agy_cli_mac_arm64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.30/agy_cli_mac_arm64.tar.gz) | 93.3 MiB | `native/linux/arm64` |
-| [agy_cli_mac_x64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.30/agy_cli_mac_x64.tar.gz) | 99.9 MiB | `native/unknown` |
-| [agy_cli_windows_arm64.zip](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.30/agy_cli_windows_arm64.zip) | 87.2 MiB | `native/win/arm64` |
-| [agy_cli_windows_x64.zip](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.30/agy_cli_windows_x64.zip) | 95.0 MiB | `native/win/x64` |
+| [agy_cli_linux_arm64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.31/agy_cli_linux_arm64.tar.gz) | 109.9 MiB | `native/linux/arm64` |
+| [agy_cli_linux_arm64_musl.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.31/agy_cli_linux_arm64_musl.tar.gz) | 105.1 MiB | `native/linux/arm64/musl` |
+| [agy_cli_linux_x64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.31/agy_cli_linux_x64.tar.gz) | 119.9 MiB | `native/unknown` |
+| [agy_cli_linux_x64_musl.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.31/agy_cli_linux_x64_musl.tar.gz) | 112.2 MiB | `native/unknown` |
+| [agy_cli_mac_arm64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.31/agy_cli_mac_arm64.tar.gz) | 97.5 MiB | `native/linux/arm64` |
+| [agy_cli_mac_x64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.31/agy_cli_mac_x64.tar.gz) | 104.2 MiB | `native/unknown` |
+| [agy_cli_windows_arm64.zip](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.31/agy_cli_windows_arm64.zip) | 91.3 MiB | `native/win/arm64` |
+| [agy_cli_windows_x64.zip](https://github.com/google-antigravity/antigravity-cli/releases/download/1.5.31/agy_cli_windows_x64.zip) | 99.3 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -74,4 +74,4 @@ antigravity-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/i
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261214.yml` · 2026-12-14T16:35:29Z._
+_数据快照: `data/card/261215.yml` · 2026-12-15T19:58:07Z._
