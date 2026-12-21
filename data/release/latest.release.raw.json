@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 120072918,
       "digest": "sha256:ca5075ade756035c111c4e7a94387e28aa51d07e2eba7f3cdebd44a01ae895aa",
-      "download_count": 2094,
+      "download_count": 3407,
       "created_at": "2026-12-18T21:58:53Z",
       "updated_at": "2026-12-18T21:59:02Z",
       "browser_download_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.1/agy_cli_linux_arm64.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 114915072,
       "digest": "sha256:b63aae5aca5037cb5f40513b24f4d9aa53e3eaaf3bdbf33a9abf6f9581f45b6a",
-      "download_count": 92,
+      "download_count": 117,
       "created_at": "2026-12-18T21:58:53Z",
       "updated_at": "2026-12-18T21:59:02Z",
       "browser_download_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.1/agy_cli_linux_arm64_musl.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 130971707,
       "digest": "sha256:773d7e6bdcd48d5d522e09ffa100b56d3247a95d570f41ad72fe4ce4dd2f963b",
-      "download_count": 12729,
+      "download_count": 19618,
       "created_at": "2026-12-18T21:58:53Z",
       "updated_at": "2026-12-18T21:59:02Z",
       "browser_download_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.1/agy_cli_linux_x64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 122875495,
       "digest": "sha256:0e5b22d92b4b1198aa5d04c480c29af2e63c5b40a5db51ce23a854e5e6cf89d8",
-      "download_count": 119,
+      "download_count": 163,
       "created_at": "2026-12-18T21:58:53Z",
       "updated_at": "2026-12-18T21:59:04Z",
       "browser_download_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.1/agy_cli_linux_x64_musl.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 106988835,
       "digest": "sha256:9308bbf606a651a87bce3aa554c29aad4f4e3f7cec3af0c1b1099a7446dfccaf",
-      "download_count": 6407,
+      "download_count": 8247,
       "created_at": "2026-12-18T21:59:02Z",
       "updated_at": "2026-12-18T21:59:09Z",
       "browser_download_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.1/agy_cli_mac_arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 114707942,
       "digest": "sha256:09c458affd73bce52fb1336bd94795401dfafa2c8dbadb176ce48df89072b5a2",
-      "download_count": 615,
+      "download_count": 862,
       "created_at": "2026-12-18T21:58:53Z",
       "updated_at": "2026-12-18T21:59:02Z",
       "browser_download_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.1/agy_cli_mac_x64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 100609611,
       "digest": "sha256:3f9eb352d2a5ba645ef0c291191327ee25cf578ed4e92d0558a96203d573ad69",
-      "download_count": 51,
+      "download_count": 77,
       "created_at": "2026-12-18T21:59:02Z",
       "updated_at": "2026-12-18T21:59:08Z",
       "browser_download_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.1/agy_cli_windows_arm64.zip"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 109575047,
       "digest": "sha256:6125a39b0dee763dc826bf16f272ddaa5e535e0057fa95046b9d67c6d5150ebd",
-      "download_count": 10683,
+      "download_count": 14560,
       "created_at": "2026-12-18T21:59:02Z",
       "updated_at": "2026-12-18T21:59:10Z",
       "browser_download_url": "https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.1/agy_cli_windows_x64.zip"
