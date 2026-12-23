@@ -2,85 +2,85 @@ about:
   description: "Antigravity CLI brings the reasoning, execution, and orchestration capabilities of Antigravity agent harness directly into your terminal."
   license: NOASSERTION
   homepage: https://antigravity.google/product/antigravity-cli/
-  head: d394863
+  head: bd19bb8
   archived: false
-  latestVersion: "1.6.2"
-  latestRelease: "1.6.2"
+  latestVersion: "1.6.3"
+  latestRelease: "1.6.3"
   latestPrerelease: ""
-  collectedAt: 2026-12-22T07:55:13Z
+  collectedAt: 2026-12-23T06:45:52Z
 timeline:
   created: 2026-05-13
-  lastCommit: 2026-12-22
-  lastVersion: 2026-12-22
-  lastRelease: 2026-12-22
+  lastCommit: 2026-12-23
+  lastVersion: 2026-12-23
+  lastRelease: 2026-12-23
   lastPrerelease: 
 popularity:
-  star: 3849
-  watcher: 33
-  fork: 330
-  release: 116
+  star: 3869
+  watcher: 34
+  fork: 332
+  release: 117
   contributor: 14
   pullRequest: 68
-  issue: 2692
+  issue: 2716
 recent:
   last30d:
-    since: 2026-11-22
-    release: 21
+    since: 2026-11-23
+    release: 22
     mergedPR: 0
     openPR: 6
-    closedIssue: 69
-    openIssue: 929
-    commit: 20
+    closedIssue: 91
+    openIssue: 899
+    commit: 21
   last60d:
-    since: 2026-10-23
+    since: 2026-10-24
     release: 43
     mergedPR: 0
-    openPR: 15
-    closedIssue: 143
-    openIssue: 1276
-    commit: 46
+    openPR: 14
+    closedIssue: 188
+    openIssue: 1248
+    commit: 47
   last90d:
-    since: 2026-09-23
+    since: 2026-09-24
     release: 65
     mergedPR: 0
     openPR: 20
-    closedIssue: 188
-    openIssue: 1459
-    commit: 67
+    closedIssue: 240
+    openIssue: 1420
+    commit: 68
   last180d:
-    since: 2026-06-25
+    since: 2026-06-26
     release: 100
     mergedPR: 10
     openPR: 29
-    closedIssue: 440
-    openIssue: 1769
-    commit: 115
+    closedIssue: 505
+    openIssue: 1728
+    commit: 116
   last360d:
-    since: 2025-12-27
+    since: 2025-12-28
     release: 100
     mergedPR: 12
     openPR: 32
-    closedIssue: 742
-    openIssue: 1950
-    commit: 133
+    closedIssue: 814
+    openIssue: 1902
+    commit: 134
   last720d:
-    since: 2025-01-01
+    since: 2025-01-02
     release: 100
     mergedPR: 12
     openPR: 32
-    closedIssue: 742
-    openIssue: 1950
-    commit: 138
+    closedIssue: 814
+    openIssue: 1902
+    commit: 139
 total:
-  release: 116
+  release: 117
   mergedPR: 12
   openPR: 32
-  closedIssue: 742
-  openIssue: 1950
-  commit: 138
+  closedIssue: 814
+  openIssue: 1902
+  commit: 139
 ---
 path: /home/runner/.x-repo/github.com/google-antigravity/antigravity-cli
-collectedAt: 2026-12-22T07:55:15Z
+collectedAt: 2026-12-23T06:45:54Z
 loc:
   Sh:
     code: 147
@@ -89,15 +89,15 @@ loc:
     files: 2
   Markdown:
     code: 0
-    comments: 2032
-    blanks: 288
+    comments: 2059
+    blanks: 290
     files: 4
 total:
   code: 150
-  comments: 2057
-  blanks: 310
+  comments: 2084
+  blanks: 312
   files: 6
 ---
 
 ---
-{"id":492385265,"author":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOScoSV84dWTPx","tag_name":"1.6.2","target_commitish":"main","name":"1.6.2","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-22T07:01:48Z","updated_at":"2026-12-22T07:01:54Z","published_at":"2026-12-22T07:01:46Z","assets":[{"id":920104802,"node_id":"RA_kwDOScoSV842169i","name":"agy_cli_linux_arm64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":121331161,"digest":"sha256:857296f25ea145a2f435690a67bb9b5ffabcf1d6d9841be3d03a3a0cd0b25a69","download_count":548,"created_at":"2026-12-22T07:01:32Z","updated_at":"2026-12-22T07:01:41Z"},{"id":920104808,"node_id":"RA_kwDOScoSV842169o","name":"agy_cli_linux_x64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":132330982,"digest":"sha256:5d27b2b25f8a142815bf412d9a0bbde5e0cba4839f04616e6032f142b190736a","download_count":1973,"created_at":"2026-12-22T07:01:32Z","updated_at":"2026-12-22T07:01:43Z"},{"id":920104806,"node_id":"RA_kwDOScoSV842169m","name":"agy_cli_mac_arm64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":112908520,"digest":"sha256:4efcdc73c64d8b4021f0eab2b448da902fad8d7398c632fc32de66964e82e59a","download_count":1601,"created_at":"2026-12-22T07:01:32Z","updated_at":"2026-12-22T07:01:41Z"},{"id":920104805,"node_id":"RA_kwDOScoSV842169l","name":"agy_cli_mac_x64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":121280334,"digest":"sha256:a721cb3281d1e503a5e176f2ad6747f163e4a9c89b2293fcc5b2105f1967c2e3","download_count":116,"created_at":"2026-12-22T07:01:32Z","updated_at":"2026-12-22T07:01:42Z"},{"id":920105444,"node_id":"RA_kwDOScoSV84217Hk","name":"agy_cli_windows_arm64.zip","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":101726834,"digest":"sha256:4a05a46e86a8edbb3a340d2f5f217d6b528b0d46bee37599c5054327e9c79dc1","download_count":4,"created_at":"2026-12-22T07:01:41Z","updated_at":"2026-12-22T07:01:45Z"},{"id":920104809,"node_id":"RA_kwDOScoSV842169p","name":"agy_cli_windows_x64.zip","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":112147840,"digest":"sha256:901fb1050c3806a5acd1143b4c7d3a1a74f7b355976e2d7de6a5782e563d54f1","download_count":1586,"created_at":"2026-12-22T07:01:32Z","updated_at":"2026-12-22T07:01:41Z"}],"body":"- Added `/rewind` (and `/undo`) and double-`Esc` rewind to `--remote-agent` sessions, returning a remote conversation to an earlier message and restoring your prompt draft if the rewind fails.\n- Added a review step in `/plugin` that shows a plugin's hooks and the commands they run before you install it or enable one awaiting review, plus a `needs review` badge on plugins that stay off until you review them.\n- Added support for subagents to run on any Gemini model enabled in your model picker, in addition to the built-in model tiers, when the main conversation uses a Gemini model on a personal Google Account.\n- Changed permission rules so a saved `allow` rule no longer overrides an `ask` rule for the same target: `ask` now always wins unless you approve the action for the current conversation. `strict` tool permission mode also now prompts for browser downloads that have a saved `allow` rule.\n- Changed the telemetry choice in first-run setup to follow your account's existing setting and to stay unchecked until that setting has loaded (previously it always started checked). Where telemetry is turned off for your account, setup hides the checkbox and `Enable Telemetry` in `/config` is disabled with the reason.\n- Changed the default model when using a Gemini API key to the top recommended Gemini model.\n- Changed the `default` option of `Agent Mode` in `/config` to read `request review`, since `auto` is the actual default mode; saved settings, behavior, and `--mode` values are unchanged.\n- Changed how local HTML `<agent-embed>` widgets appear in chat: the CLI renders the Markdown file saved next to the HTML file (same name, `.md`) when there is one, and otherwise shows a clickable link. HTML reports without a matching Markdown file are no longer converted to inline text.\n- Improved agent speed by running up to 16 consecutive parallel-safe tool calls from the same turn at once instead of one at a time.\n- Improved conversations with many images, PDFs, or other media on Gemini models with a personal Google Account: requests now hold up to 64 MiB of encoded media (previously 24 MiB) before older items are replaced with text descriptions.\n- Improved context compaction in conversations that use skills by listing the skills the agent has already read and reminding it to re-read them, so it is less likely to forget their instructions in long sessions.\n- Improved Auto mode to retry its command safety review after a brief rate limit or server error instead of immediately asking you to approve the command.\n- Improved `/projects` to list up to 10 of your most recently and frequently used projects right below the current one, in both local and `--remote-agent` sessions.\n- Improved Agent View so returning to a recently viewed conversation shows it immediately instead of reloading the transcript, and sped up loading long conversations.\n- Improved `/plugin install` (interactive and `-p`) to match `agy plugin install`, accepting a plugin name without `@<marketplace>` and `github.com` URLs.\n- Improved `/hooks` to list hooks from Agent Plugins 1.1 plugins, marked read-only.\n- Improved `/grill-me` to ask related questions together in rounds, each with a recommended answer, instead of one question at a time.\n- Improved voice dictation over SSH: with no forwarded microphone, the CLI now stops immediately and explains how to use your workstation's microphone with `agy mic-serve`.\n- Improved OSC 7501 terminal status previews to show the first plain-text line of the agent's reply, without Markdown formatting, code blocks, or escape sequences.\n- Improved error messages when a Google Cloud organization policy blocks the requested model or a model requires a paid billing account in a supported region.\n- Improved plugin security by keeping plugin symlinks confined when a workspace is opened through a symlinked path, refusing marketplace redirects from `https://` to `http://`, and sending account identity checks only to public `https://` hosts declared by the plugin.\n- Improved MCP OAuth security by validating server-supplied metadata URLs and discovery redirects, and added a 20-second timeout so sign-in no longer hangs on unresponsive servers.\n- Fixed changing any setting silently removing some valid `allow` and `deny` permission rules from `settings.json`, such as rules for multi-line commands.\n- Fixed file edits silently deleting the matched text when the model left out the replacement text; the edit is now rejected so the agent can correct it.\n- Fixed the agent changing a file's line endings when it overwrites the whole file, which turned CRLF files into LF and made every line show as changed.\n- Fixed inline edit and per-turn diffs showing solid colored blocks instead of text for files with Windows (CRLF) line endings.\n- Fixed follow-up prompts not appearing when a single tool call needs several permissions or MCP elicitations in a row.\n- Fixed permission prompts, previews, and `agy acp` tool notifications showing the original tool call instead of the one that will run when a `PreToolUse` hook rewrites its arguments.\n- Fixed subagent approval alerts appearing without the command or resource being requested.\n- Fixed slash commands typed in the middle or at the end of a message (such as `do X /plan`) being duplicated at the end of the message.\n- Fixed slash commands passed with `-i` / `--prompt-interactive` sometimes running an unrelated skill with a similar name.\n- Fixed recalling a message you sent while the agent was working, before it had gone out, causing your next mid-turn message to be deleted.\n- Fixed print mode (`-p`) hanging when a run ends with an error while a tool step is still marked as running, or when a turn finishes almost immediately.\n- Fixed slash commands in print mode ignoring `--print-timeout` and always stopping after 20 seconds.\n- Fixed the permission-denied hint in print mode suggesting an MCP allow rule that never matches; it now shows the correct `mcp(<server>/<tool>)` format.\n- Fixed the model chosen with `--model` switching back to the one in the `--settings` file after changing any other setting during the session.\n- Fixed the first message failing with a 404 error when a custom model saved in `settings.json` is selected in `GEMINI_API_KEY` sessions.\n- Fixed `--agent` making `--remote-agent --continue` fail with `Conversation Not Opened`, and creating stray conversations when used with `agy models`, `agy agents`, or `agy usage`.\n- Fixed conversation lines vanishing in inline mode when a multiline prompt grows, and blank lines disappearing from terminal scrollback.\n- Fixed curly quotes, em dashes, and ellipses from input methods, dictation, or smart punctuation being swallowed or triggering `Alt` shortcuts such as opening Agent View. On macOS terminals that neither send Option as Meta nor support the Kitty keyboard protocol, `Option+[` and `Option+]` now type quotes.\n- Fixed pressing `Esc` in Vim mode sometimes canceling the running turn instead of leaving Insert or Visual mode or clearing a partly typed command.\n- Fixed the `Left` and `Right` arrow keys switching between `/btw` answers instead of moving the cursor while you type with a `/btw` card open.\n- Fixed the list of active subagents and tasks below the prompt keeping keyboard focus after you open an item or paste, and not responding to `Enter`, `Up`, and `Down` while a `/btw` answer is open.\n- Fixed subagents that are waiting on background tasks or their own subagents still showing their last step (such as `Generating`) in the active items list.\n- Fixed long tool calls, errors, and diffs being cut off at the terminal edge in the subagent detail view.\n- Fixed agent questions with many or long answer choices overflowing the terminal; the choices now scroll.\n- Fixed mouse selections and divider drags getting stuck in `/diff`, expanded file-edit approvals, and Agent View when the button is released outside the terminal.\n- Fixed `/resume` erasing filter text typed while conversations are still loading.\n- Fixed the resume hint being printed twice when you leave the CLI.\n- Fixed long or multi-line MCP server errors pushing other servers and actions off-screen in `/mcp`.\n- Fixed `/config` and custom status lines reporting the terminal sandbox as off while Auto mode was enforcing it.\n- Fixed `transcript_path` in the data passed to custom status line scripts pointing to a file that does not exist.\n- Fixed `/projects` listing internal projects that the desktop app creates for background automations.\n- Fixed Markdown links to bare absolute paths (such as `/home/me/notes.md`) and wrapped plan links in `/usage` not opening when clicked in some terminals.\n- Fixed `/theme import` from a GitHub URL ignoring operating system proxy settings and `ALL_PROXY`.\n- Fixed voice recording failing on Linux with PipeWire older than 1.2 by falling back to other audio tools.\n- Fixed interactive `/plugin install` reporting that a plugin was not found when the marketplace could not be reached, `agy plugin uninstall` reporting success for plugins that are not installed, and `agy plugin import` exiting with success when an import fails.\n- Fixed installed plugins being dropped from the CLI's plugin records when `config.json` exists but cannot be read.\n- Fixed plugin commands falsely asking you to sign in again after temporary network, rate-limit, or server errors, and credential refreshes overwriting a concurrent sign-out or account change.\n- Fixed `agy mcp` commands rejecting an `mcp_config.json` that contains comments, trailing commas, or a UTF-8 byte order mark. Saving changes through the CLI still rewrites the file without comments.\n- Fixed sessions freezing when an MCP tool call was made while its server was still loading or reconnecting; canceling and timeouts now take effect right away.\n- Fixed MCP elicitation prompts failing with `unexpected end of JSON input` after being approved, and crashes when an MCP server returns malformed responses.\n- Fixed global MCP tools becoming unavailable when many global skills are installed.\n- Fixed global rules files (such as `~/.gemini/config/AGENTS.md`) being loaded twice when they are symlinks to a rule already loaded from the workspace.\n- Fixed `GEMINI.md` and `AGENTS.md` files that the agent saved as conversation artifacts being loaded as rules in that conversation.\n- Fixed a canceled turn continuing to set up customizations and MCP servers, which could make an immediate follow-up message fail.\n- Fixed subagents that fail to launch leaving behind the workspace copy (such as a Git worktree) created for them.\n- Fixed `/swarm` sessions going idle when an agent started waiting for messages in the same step that another tool call failed.\n- Fixed archived conversations and their subagents being resumed in the background.\n- Fixed `agy server status` and `agy server restart` treating conversations as inactive while their background tasks or subagents were still running.\n- Fixed ACP sessions signed in with Google Cloud Application Default Credentials failing once the first access token expired.\n- Fixed `agy acp` browser sign-in opening a blank page, and being refused in JetBrains IDEs connected to Google Cloud Workstations.\n- Fixed ACP sessions hanging when the conversation stream closes without an error, and ignoring the `useG1Credits` setting in `settings.json`.\n- Fixed headless Remote Control startup hanging or switching to print mode when launched with a piped or open non-terminal stdin, such as from a service manager.\n- Fixed `agy remote-control start` on macOS failing with `daemon did not start` when the system defers launching the background service.\n- Fixed cloud conversation lists going stale after a temporary server timeout.\n- Fixed switching conversations or accounts in `--remote-agent` sessions while settings are syncing sometimes applying the previous conversation's permission mode to the new one.\n- Fixed `--continue` on Windows resuming an older conversation when the same folder was opened with a different drive-letter case (such as `d:\\repo` and `D:\\repo`).\n- Fixed custom status line and terminal title commands that contain quotes failing on Windows.\n- Fixed stray console windows opening on Windows for update checks, status line commands, local MCP servers, and `!` shell commands, and log messages appearing on top of the CLI interface.\n- Fixed plugins, skills, and other customizations being silently skipped on Windows when their folders are linked with directory junctions (`mklink /J`).\n- Fixed CLI updates on Windows failing without a retry when antivirus or another program briefly blocks the file.\n- Fixed auto-update on macOS and Linux deleting the previous binary while other CLI sessions were still running from it.\n- Fixed `AGY_CLI_DISABLE_AUTO_UPDATE` being ignored unless set to exactly `true`; `1` and `on` now also disable automatic updates.\n- Fixed sign-in for `agy --hub` and `agy remote-control` failing when the connection dropped during the final step.\n- Fixed prompts in the `--hub` Web UI failing with `WebSocket connection closed unexpectedly` after the page sat idle or an SSH tunnel dropped.\n- Fixed pending comments on image and PDF regions in the `--hub` Web UI failing to send after a page reload.\n- Fixed Markdown links and media in the `--hub` Web UI failing to load when the file path contains spaces or non-ASCII characters.\n- Fixed first-time sign-in to Google plugins (such as Drive or Gmail) from the `--hub` Web UI skipping Google's account chooser.\n","reactions":{"total_count":2,"+1":2,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":0,"eyes":0}}
+{"id":493989263,"author":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOScoSV84dca2P","tag_name":"1.6.3","target_commitish":"main","name":"1.6.3","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-23T04:03:45Z","updated_at":"2026-12-23T04:03:51Z","published_at":"2026-12-23T04:03:42Z","assets":[{"id":925654652,"node_id":"RA_kwDOScoSV843LF58","name":"agy_cli_linux_arm64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":121466545,"digest":"sha256:5706f8bdf8214035790e93fd4c334a330c139fe1b1812ec56eb41c0d322e6fac","download_count":681,"created_at":"2026-12-23T04:03:28Z","updated_at":"2026-12-23T04:03:37Z"},{"id":925654631,"node_id":"RA_kwDOScoSV843LF5n","name":"agy_cli_linux_x64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":132483178,"digest":"sha256:1896de6a1430d1d3d2441dacba76750fa1c525186acb7bdba4fd1a17d727417d","download_count":3051,"created_at":"2026-12-23T04:03:28Z","updated_at":"2026-12-23T04:03:37Z"},{"id":925654628,"node_id":"RA_kwDOScoSV843LF5k","name":"agy_cli_mac_arm64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":113038671,"digest":"sha256:fd90cfb16d0d9b8a5c30941f87bbcab8abe88435bc020593df910b56254d785e","download_count":1824,"created_at":"2026-12-23T04:03:28Z","updated_at":"2026-12-23T04:03:37Z"},{"id":925654651,"node_id":"RA_kwDOScoSV843LF57","name":"agy_cli_mac_x64.tar.gz","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":121424069,"digest":"sha256:15081ec762ded9a3557a212fe5940aed6ebe2324d3f1b3a8c4a1adcb5de00f64","download_count":153,"created_at":"2026-12-23T04:03:28Z","updated_at":"2026-12-23T04:03:38Z"},{"id":925655318,"node_id":"RA_kwDOScoSV843LGEW","name":"agy_cli_windows_arm64.zip","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":101851296,"digest":"sha256:73d964511550319859c17a39c010739e93f5702d41f680615c169a6a67a673ee","download_count":11,"created_at":"2026-12-23T04:03:37Z","updated_at":"2026-12-23T04:03:41Z"},{"id":925654640,"node_id":"RA_kwDOScoSV843LF5w","name":"agy_cli_windows_x64.zip","label":"","uploader":{"login":"haofan","id":3281311,"node_id":"MDQ6VXNlcjMyODEzMTE=","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/zip","state":"uploaded","size":112297031,"digest":"sha256:787610eb8fa90c3ec56aa55d195431872d2152378c99fdbe8ff2e1e1e103c783","download_count":2047,"created_at":"2026-12-23T04:03:28Z","updated_at":"2026-12-23T04:03:37Z"}],"body":"- Added `/diff` to `--remote-agent` sessions, showing `All Changes` for remote Git repositories and `Per Turn` diffs without waking a stopped environment (`Commit Tree` is hidden). Custom status line scripts in `--remote-agent` sessions now also receive the remote workspace's `vcs` field (for Git repositories) instead of checking the local directory.\n- Improved automatic conversation titles in local interactive sessions to use short sentence-case summaries in your message's language (previously title case), and to fall back to another model on capacity errors or timeouts when one is available. Opening messages that are only greetings, brief pleasantries, or a single non-code word without attachments are skipped and stay untitled unless renamed.\n- Improved error messages when a model is unavailable for your account or license, a TLS certificate check fails, or a request times out, instead of showing a generic error. Unavailable-model errors now stop without retrying, and print mode marks timeouts as retryable and TLS certificate or unavailable-model errors as non-retryable.\n- Improved Agent View digests to show the turn's latest error message in the `Error` row when available, replacing `turn failed` or appearing after a step- or token-limit reason.\n- Fixed a startup race where `--dangerously-skip-permissions` could override already-loaded admin controls or a later admin policy refresh could clear `--sandbox`. In `--remote-agent` sessions, the remote permission preset now takes precedence over both flags right away.\n- Fixed the selection shifting in quota and credit limit recovery menus when AI credit or upgrade options finish loading, so pressing `Enter` stays on the option you picked (such as `Switch model` or `Not now`) instead of turning on `Use AI credits` or opening an upgrade or credits link.\n- Fixed agent replies sometimes disappearing from the transcript when a tool call followed a thinking step and reply, merging them into the previous tool group.\n- Fixed pressing `Tab` to amend when rejecting a file-edit or file-creation approval erasing inline comments kept from its expanded diff. The amend box now grows up to 5 rows and scrolls while `Enter` still submits, and stale approval prompt state no longer carries over when the prompt changes.\n- Fixed `/resume` being hidden behind an incoming tool approval or agent question while still capturing your keys, which made the prompt look frozen; `/resume` now stays visible and scrollable until you close it.\n- Fixed pressing `Esc` in the prompt reopening dismissed suggestion menus, which blocked clearing inputs like `/` with double-`Esc` and reopened menus when leaving Vim editing modes.\n- Fixed `Enter` in Vim Insert mode (with `Insert First` off) doing nothing or running another action when `Alt+Enter` is unbound or rebound; it now inserts a newline, keeps the cursor visible, and refreshes suggestions.\n- Fixed shifted `Alt` punctuation shortcuts such as `Alt+<` and `Alt+>` (jump to the start or end of the prompt) not working in terminals using the Kitty keyboard protocol.\n- Fixed `/config` and `/theme` keeping a stale text prompt active when interrupted by another panel or screen, which could crash or overwrite `Color Scheme` when reopening `/config` or make `Enter` create a theme instead of importing one when returning to `/theme`.\n- Fixed pressing approve-all (`Shift+A`) or reject-all (`Shift+R`) in `/artifact` submitting an empty review, showing `Review submitted`, and closing the panel when no pending or unsubmitted decisions remain.\n- Fixed `/diff` staying stuck loading when an in-flight load finishes while another panel (such as a waiting subagent) covers it, and cleared active mouse drags when leaving `/diff`.\n- Fixed Agent View's expanded digest staying expanded when the selected conversation changes without moving the cursor, such as after a search, refresh, or reopen.\n- Fixed Agent View digest approval hints so clipped commands suggest your bound expand key only when the key is active and expanding fits the full command and its approval keys, and otherwise say `open to review it`; approvals that must be opened now also name the requesting subagent.\n- Fixed Agent View digests to decode percent-encoded and Windows workspace folder names (hiding bare drive roots) and show the newest code review instead of the oldest, formatting GitHub pull request URLs as `owner/repo#N`.\n- Fixed `Thought for` totals in `medium` verbosity summaries being inflated by reply or tool-call steps (and explicit zero-second durations) or reduced by negative durations.\n- Fixed slash-command output, `!` shell output, and alert lines starting with a URL followed by other text, or containing only `http://` or `https://`, being turned into a single broken link and losing leading indentation.\n- Fixed OSC 7501 terminal status not reporting `blocked` during MCP OAuth sign-in when the panel is not covered by a higher-priority prompt, and fixed the MCP sign-in panel missing a finished browser sign-in or freezing its spinner after returning from another panel.\n- Fixed plugin listings and details dropping metadata or hiding MCP servers when a plugin's `plugin.json` or `mcp_config.json` contains comments or trailing commas.\n- Fixed plugin MCP servers starting or restarting while a plugin is being installed, upgraded, or uninstalled in a running session, which could lock the plugin folder and cause access-denied errors on Windows.\n- Fixed creating a Git worktree for subagents, `/swarm` workers, and `run_workflow` agents failing when the repository contains an untracked nested Git repository; nested repositories and other non-regular untracked entries are skipped while symlinks and your other uncommitted changes are kept.\n- Fixed local path completion on Windows (such as in `/add-dir` and `@` file mentions) crashing on invalid path segments like trailing spaces or dots.\n- Fixed reading `config.json` and local state files on Windows failing without a retry when antivirus or a concurrent write briefly locks the file.\n","reactions":{"total_count":3,"+1":2,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":1,"eyes":0}}
