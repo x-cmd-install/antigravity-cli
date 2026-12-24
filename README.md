@@ -19,7 +19,7 @@ Total: **147** lines of code across **6** files in the top 5 languages.
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Sh | 147 | 25 | 22 | 2 |
-| Markdown | 0 | 2,059 | 290 | 4 |
+| Markdown | 0 | 2,121 | 292 | 4 |
 
 ## Source
 
@@ -29,39 +29,39 @@ Total: **147** lines of code across **6** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `1.6.3` (2026-12-23)
-- **Last commit**: 2026-12-23
+- **Latest**: `1.6.4` (2026-12-24)
+- **Last commit**: 2026-12-24
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 3,869 · **Forks**: 332 · **Open issues**: 2,716 · **Contributors**: 14
+- **Stars**: 3,883 · **Forks**: 335 · **Open issues**: 2,730 · **Contributors**: 14
 
 ## Totals (cumulative)
 
-- **Releases**: 117 · **Merged PRs**: 12 · **Open PRs**: 32 · **Closed issues**: 814 · **Open issues**: 1902 · **Commits**: 139
+- **Releases**: 118 · **Merged PRs**: 12 · **Open PRs**: 32 · **Closed issues**: 855 · **Open issues**: 1875 · **Commits**: 140
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 22 | 0 | 6 | 91 | 899 | 21 |
-| last60d | 2026-10-24 | 43 | 0 | 14 | 188 | 1248 | 47 |
-| 90d | 2026-09-24 | 65 | 0 | 20 | 240 | 1420 | 68 |
-| last180d | 2026-06-26 | 100 | 10 | 29 | 505 | 1728 | 116 |
-| 360d | 2025-12-28 | 100 | 12 | 32 | 814 | 1902 | 134 |
-| last720d | 2025-01-02 | 100 | 12 | 32 | 814 | 1902 | 139 |
+| 30d | 2026-11-24 | 22 | 0 | 6 | 91 | 876 | 22 |
+| last60d | 2026-10-25 | 43 | 0 | 14 | 195 | 1250 | 48 |
+| 90d | 2026-09-25 | 65 | 0 | 20 | 257 | 1412 | 69 |
+| last180d | 2026-06-27 | 100 | 10 | 29 | 533 | 1707 | 117 |
+| 360d | 2025-12-29 | 100 | 12 | 32 | 855 | 1875 | 135 |
+| last720d | 2025-01-03 | 100 | 12 | 32 | 855 | 1875 | 140 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [agy_cli_linux_arm64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.3/agy_cli_linux_arm64.tar.gz) | 115.8 MiB | `native/linux/arm64` |
-| [agy_cli_linux_x64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.3/agy_cli_linux_x64.tar.gz) | 126.3 MiB | `native/unknown` |
-| [agy_cli_mac_arm64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.3/agy_cli_mac_arm64.tar.gz) | 107.8 MiB | `native/linux/arm64` |
-| [agy_cli_mac_x64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.3/agy_cli_mac_x64.tar.gz) | 115.8 MiB | `native/unknown` |
-| [agy_cli_windows_arm64.zip](https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.3/agy_cli_windows_arm64.zip) | 97.1 MiB | `native/win/arm64` |
-| [agy_cli_windows_x64.zip](https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.3/agy_cli_windows_x64.zip) | 107.1 MiB | `native/win/x64` |
+| [agy_cli_linux_arm64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.4/agy_cli_linux_arm64.tar.gz) | 116.6 MiB | `native/linux/arm64` |
+| [agy_cli_linux_x64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.4/agy_cli_linux_x64.tar.gz) | 127.2 MiB | `native/unknown` |
+| [agy_cli_mac_arm64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.4/agy_cli_mac_arm64.tar.gz) | 108.6 MiB | `native/linux/arm64` |
+| [agy_cli_mac_x64.tar.gz](https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.4/agy_cli_mac_x64.tar.gz) | 116.6 MiB | `native/unknown` |
+| [agy_cli_windows_arm64.zip](https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.4/agy_cli_windows_arm64.zip) | 97.9 MiB | `native/win/arm64` |
+| [agy_cli_windows_x64.zip](https://github.com/google-antigravity/antigravity-cli/releases/download/1.6.4/agy_cli_windows_x64.zip) | 107.9 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for antigravity-cli lives in the [x-cmd/install](https://github
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:46:06Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:51:10Z._
